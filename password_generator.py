@@ -29,8 +29,8 @@ for i in range(0,nr_numbers):
     password_list.append(random.choice(numbers))
 
 random.shuffle(password_list)
-Password = ""
+password = ""
 for i in password_list:
-    Password += i
+    password += i
 
-print("Your password is: ", Password)
+print(f"Your password is: {password}")
